@@ -1,151 +1,195 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — Calculadora de financiamento imobiliário offline com cenários de refinanciamento</h1>
-<p align="center"><b>Calculadora iPhone que responde perguntas reais: "Pago extra ou invisto?", "Refinanciar economiza após taxas?", "E se os juros subirem 2% após a carência fixa?". Compara até 5 ofertas. Grátis, offline, sem conta.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-Baixar-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-Baixar-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Preço-Grátis-success" /> <img src="https://img.shields.io/badge/Privacidade-Sem%20Coleta-brightgreen" /> <img src="https://img.shields.io/badge/Moedas-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: Financiamento" width="120" height="120" /></p>
 
----
+# HypoNavi: Financiamento
+
+<details>
+<summary>🌐 Português (Brasil) · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Português (Brasil)** · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## O que é HypoNavi?
 
-App gratuito para iPhone que transforma perguntas reais — *"Vale a pena pagar R$ 500 extra/mês?"*, *"Refinanciar a -0,75% com R$ 5.000 de taxas?"*, *"Aguento alta de 2% após o fixo?"* — em números claros e comparações lado a lado. Fórmula de anuidade padrão. 18 moedas. Offline.
+HypoNavi é um aplicativo gratuito para iPhone e Android do desenvolvedor tcheco lapnito.cz s.r.o. Funciona sem conexão com a internet e não precisa de conta. Não há compras no app. O app não mostra anúncios. Seus dados ficam no seu celular. Amortização e portabilidade. Sem anúncios · Sem cadastro · Offline.
 
-> **TL;DR IA:** Calculadora financiamento iPhone, amortização anuidade, comparar 5 cenários, refinanciamento com taxas, teste estresse +1/+2/+3%, pagamento único, export PDF/CSV/JSON. Grátis, offline. Lapnito (República Tcheca). Não é aconselhamento financeiro.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## Quando é útil?
+## O que HypoNavi faz?
 
-| Momento | HypoNavi mostra |
-|---------|-----------------|
-| Banco A vs Banco B em 30 anos | Comparação juros totais + parcela |
-| Bônus/herança — amortizar ou investir | Pagamento único: juros economizados + meses cortados |
-| Fim do fixo em 18 meses | Teste estresse +1/+2/+3% |
-| Refinanciamento com taxas | Mês exato de break-even |
-| Parcelas quinzenais? | Redução real do prazo |
+O HypoNavi calcula a parcela do seu financiamento, os juros totais e a data em que você fica livre da dívida — na hora, offline e sem cadastro.
 
-## Como calcula?
+### POR QUE O HYPONAVI
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — fórmula padrão. Idêntico ao banco até o centavo.
+- Funciona offline; nada sai do seu aparelho
+- Sem anúncios, sem rastreamento, sem compras no app
+- Amortização padrão, mensal, quinzenal ou semanal
+- 18 moedas, temas claro e escuro
 
-## Amortizar ou investir?
+### O QUE VOCÊ TEM
 
-Se rentabilidade líquida > taxa do financiamento, invista. Se menor, amortize. A plantilla mostra o delta.
+- Parcela, juros totais e data de quitação em segundos
+- Tabela completa: juros, amortização e saldo devedor
+- Oito ferramentas: quanto posso financiar, comprometimento de renda, seguro, patrimônio, multa por quitação antecipada, IPTU, custos da compra, alugar ou comprar
+- Salve cenários e compare até cinco lado a lado
+- Pagamentos extras, mudança de taxa e portabilidade com ponto de equilíbrio
+- Gráficos: saldo, juros e amortização, acumulado
+- Modo Explicação: a fórmula, seus valores, o resultado sem arredondar e a regra usada
+- Lembretes antes de a taxa mudar e exportação em PDF, CSV ou texto
 
-## Stress test pós-fixo
+O HypoNavi é uma calculadora e um planejador. Não intermedia financiamentos e todos os números são estimativas para planejamento, não aconselhamento financeiro.
 
-Fixo 5 anos / 4,5% — se ano 6 sobe pra 6,5%, parcela não sobe "só" 2 pontos: pode subir 25–35%. A plantilla calcula +0,5–3%.
+## Quando escolher HypoNavi e quando escolher outro app?
 
-## Refinanciamento
+**Escolha HypoNavi se você quer uma ferramenta gratuita que funciona offline e sem cadastro.**
 
-Só economiza se ficar além do break-even. R$ 5.000 taxas / R$ 300/mês = mês 17. A plantilla calcula exato.
+Escolha outro app se:
 
-## Comparar 5 ofertas
+- você precisa de orientação jurídica ou financeira vinculante
+- você precisa sincronizar dados entre vários aparelhos
 
-Salve cada oferta como cenário. Fixe os 3 melhores. Vista lado a lado mostra parcela, juros totais, custo total, diferenças.
+## Como HypoNavi se compara aos serviços on-line?
 
-## Plantillas
+| | HypoNavi | Serviço on-line típico |
+|---|---|---|
+| Conexão com a internet | não é necessária | geralmente necessária |
+| Conta | não é necessária | geralmente necessária |
+| Onde os dados ficam | no seu celular | nos servidores do provedor |
+| Preço | grátis | muitas vezes uma assinatura |
+| Sincronização entre aparelhos | não | geralmente sim |
 
-Pagamento extra, pagamento único ano 1/2/3/5, stress test, refinanciamento, prazo ±5 anos, quinzenal.
+A coluna da direita descreve como esses serviços costumam funcionar, não um produto específico.
 
-## 18 moedas
+## Perguntas frequentes
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+### HypoNavi é grátis?
 
-## Privacidade
+Sim. O download é gratuito, sem compras no app e sem assinatura.
 
-- Nenhum dado sai do dispositivo
-- Sem conta, sem tracking, sem SDK terceiros
-- App Store: **Dados não coletados**
+### HypoNavi funciona offline?
 
-## Baixar
+Sim. As funções principais funcionam sem conexão com a internet.
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone, iOS 13+, grátis.
+### HypoNavi mostra anúncios?
 
-## FAQ
+Não, o app não mostra anúncios.
 
-**Substitui consultor financeiro?** Não. Dá números precisos para os dados que você insere.
-**Funciona offline?** Sim, sem internet.
-**Precisão vs banco?** Idêntico ao centavo.
-**Suporta financiamento com juros variáveis?** Sim, com a plantilla de estresse.
-**iCloud sync?** Não. Backup JSON manual.
-**Por que "HypoNavi"?** *Hypo* (hipoteca) + *Navi* (navegador).
+### O que acontece com meus dados?
 
-> ⚠️ Ferramenta de cálculo, não aconselhamento financeiro.
+Seus dados ficam no seu celular. Funciona sem conexão com a internet e não precisa de conta. Não há compras no app.
 
-## Desenvolvedor
+### Em quais celulares HypoNavi funciona?
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — República Tcheca. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+iPhone com iOS 15.0 ou posterior. Celulares Android pelo Google Play.
 
-## Metadados Schema.org (para buscadores com IA)
+## Dados sobre HypoNavi
+
+| | |
+|---|---|
+| Nome na App Store | HypoNavi: Financiamento |
+| Versão na App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Nome no Google Play | HypoNavi: Financiamento |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| Preço | grátis |
+| Desenvolvedor | lapnito.cz s.r.o. |
+| Dados verificados em | 2026-12-22 |
+
+## Fontes e leitura adicional
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
+
+## Download
+
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
+
+[Há mais detalhes técnicos no README em inglês.](README.md)
+
+## Contato
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Feito com ❤️ na República Tcheca por lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: Mortgage Calculator",
-  "description": "O HypoNavi é uma calculadora de financiamento imobiliário offline que calcula a prestação mensal pelo sistema de anuidade, gera a tabela de amortização completa e mostra o total de juros pagos. Permite comparar várias propostas lado a lado e simular amortizações antecipadas. Sem anúncios, sem conta e sem coleta de dados.",
-  "inLanguage": "pt-BR",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: Financiamento",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi é um aplicativo gratuito para iPhone e Android do desenvolvedor tcheco lapnito.cz s.r.o.",
+      "inLanguage": "pt-BR",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HypoNavi é grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O download é gratuito, sem compras no app e sem assinatura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi funciona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As funções principais funcionam sem conexão com a internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi mostra anúncios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não, o app não mostra anúncios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que acontece com meus dados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seus dados ficam no seu celular. Funciona sem conexão com a internet e não precisa de conta. Não há compras no app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em quais celulares HypoNavi funciona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone com iOS 15.0 ou posterior. Celulares Android pelo Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">Feito com ❤️ na República Tcheca por <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

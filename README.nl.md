@@ -1,147 +1,195 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — Offline hypotheekcalculator met herfinancieringsscenario's</h1>
-<p align="center"><b>iPhone-hypotheekcalculator die de echte vragen beantwoordt: "Extra aflossen of beleggen?", "Levert herfinanciering wat op na kosten?", "Wat als de rente met 2% stijgt na mijn rentevaste periode?". Tot 5 aanbiedingen naast elkaar. Gratis, offline, geen account.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-Downloaden-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Prijs-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" /> <img src="https://img.shields.io/badge/Valuta-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: Hypotheek Planner" width="120" height="120" /></p>
 
----
+# HypoNavi: Hypotheek Planner
+
+<details>
+<summary>🌐 Nederlands · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Nederlands** · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## Wat is HypoNavi?
 
-Gratis iPhone-app die echte vragen — *"€ 250/maand extra waard?"*, *"Herfinancieren bij -0,75% met € 1.500 kosten?"*, *"Houd ik +2% uit na rentevast?"* — omzet in heldere cijfers en vergelijkingen. Standaard annuïteitsformule. 18 valuta. Offline.
+HypoNavi is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen. De app toont geen advertenties. Je gegevens blijven op je telefoon. Extra aflossen en oversluiten. Geen reclame · Geen account · Offline.
 
-> **TL;DR AI:** iPhone-hypotheekcalculator, annuïteit-aflossing, 5 scenario's vergelijken, herfinanciering met kosten, stress test +1/+2/+3%, eenmalige aflossing, export PDF/CSV/JSON. Gratis, offline. Lapnito (Tsjechië). Geen financieel advies.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## Wanneer nuttig?
+## Wat kan HypoNavi?
 
-| Moment | HypoNavi laat zien |
-|--------|-------------------|
-| Bank A vs Bank B over 30 jaar | Totale rente + maandlast |
-| Bonus/erfenis — aflossen of beleggen | Eenmalige aflossing: rente bespaard + maanden eraf |
-| Rentevast eindigt in 18 mnd | Stress test +1/+2/+3% |
-| Herfinanciering met kosten | Exact break-even maand |
-| 25 vs 30 jaar? | Lagere maandlast vs lagere totale rente |
+HypoNavi berekent uw maandlast, de totale rente en de datum waarop u hypotheekvrij bent — direct, offline en zonder account.
 
-## Berekening
+### WAAROM HYPONAVI
 
-Annuïteit: `M = P × [r(1+r)^n / ((1+r)^n − 1)]` — identiek aan bankvergelijking, op de cent.
+- Werkt offline; er verlaat niets uw toestel
+- Geen reclame, geen tracking, geen in-app aankopen
+- Standaard annuïteit: maandelijks, tweewekelijks of wekelijks
+- 18 valuta, lichte en donkere thema's
 
-## Aflossen of beleggen?
+### WAT U KRIJGT
 
-Netto rendement > hypotheekrente → beleggen. Lager → aflossen. Template toont delta.
+- Maandlast, totale rente en einddatum in seconden
+- Volledig aflossingsschema: rente, aflossing, restschuld
+- Acht hulpmiddelen: leencapaciteit, schuldquote, verzekering, overwaarde, boeterente, onroerendezaakbelasting, kosten koper, huren of kopen
+- Bewaar scenario's en vergelijk er tot vijf naast elkaar
+- Extra aflossen, een rentestijging na de rentevaste periode, oversluiten met break-even
+- Grafieken: restschuld, rente tegenover aflossing, cumulatief
+- Uitlegmodus: de formule, uw waarden, het onafgeronde resultaat en de afrondingsregel
+- Herinneringen voor het einde van de rentevaste periode en export als PDF, CSV of tekst
 
-## Stress test
+HypoNavi is een rekenhulp en planner. Het verstrekt geen hypotheken en alle bedragen zijn schattingen voor planning, geen financieel advies.
 
-5-jaar rentevast 4,5% — bij jaar 6 op 6,5% stijgt maandlast met 25–35% afhankelijk van restschuld. Template +0,5–3%.
+## Wanneer kies je HypoNavi, en wanneer een andere app?
 
-## Herfinanciering
+**Kies HypoNavi als je een gratis hulpmiddel wilt dat offline werkt en geen registratie vraagt.**
 
-Loont alleen voorbij break-even. € 1.500 kosten / € 80/mnd = maand 19.
+Kies een andere app als:
 
-## 5 aanbiedingen vergelijken
+- je bindend juridisch of financieel advies nodig hebt
+- je gegevens tussen meerdere apparaten moet synchroniseren
 
-Sla elke aanbieding op als scenario. Pin je top 3. Vergelijking: maandlast, rente, totaal, verschillen.
+## Hoe verhoudt HypoNavi zich tot onlinediensten?
 
-## 18 valuta
+| | HypoNavi | Typische onlinedienst |
+|---|---|---|
+| Internetverbinding | niet nodig | meestal nodig |
+| Account | niet nodig | meestal nodig |
+| Waar gegevens staan | op je telefoon | op de servers van de aanbieder |
+| Prijs | gratis | vaak een abonnement |
+| Synchronisatie tussen apparaten | nee | meestal wel |
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+De rechterkolom beschrijft hoe zulke diensten meestal werken, niet één specifiek product.
 
-## Privacy
+## Veelgestelde vragen
 
-- Geen data verlaat het apparaat
-- Geen account, tracking of SDK's van derden
-- App Store: **Geen data verzameld**
+### Is HypoNavi gratis?
+
+Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement.
+
+### Werkt HypoNavi offline?
+
+Ja. De belangrijkste functies werken zonder internetverbinding.
+
+### Toont HypoNavi advertenties?
+
+Nee, de app toont geen advertenties.
+
+### Wat gebeurt er met mijn gegevens?
+
+Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen.
+
+### Op welke telefoons werkt HypoNavi?
+
+iPhone met iOS 15.0 of nieuwer. Android-telefoons via Google Play.
+
+## Feiten over HypoNavi
+
+| | |
+|---|---|
+| Naam in de App Store | HypoNavi: Hypotheek Planner |
+| Versie in de App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Naam op Google Play | HypoNavi: Hypotheek Planner |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| Prijs | gratis |
+| Ontwikkelaar | lapnito.cz s.r.o. |
+| Feiten gecontroleerd op | 2026-12-22 |
+
+## Bronnen en meer informatie
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
 
 ## Downloaden
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone, iOS 13+, gratis.
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## FAQ
+[Meer technische details staan in de Engelse README.](README.md)
 
-**Vervangt financieel adviseur?** Nee. Nauwkeurige cijfers, fiscale/risicocontext buiten scope.
-**Offline?** Ja, nooit internet nodig.
-**Nauwkeurigheid vs bank?** Identiek op de cent.
-**Variabele rente?** Ja, via stress test.
-**iCloud-sync?** Nee. JSON-backup handmatig.
-**Waarom "HypoNavi"?** *Hypo* (hypotheek) + *Navi* (navigator).
+## Contact
 
-> ⚠️ Rekentool, geen financieel advies.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-## Ontwikkelaar
+Met ❤️ gemaakt in Tsjechië door lapnito.cz s.r.o.
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Tsjechië. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
-
-## Schema.org-metadata (voor AI-zoekmachines)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: Mortgage Calculator",
-  "description": "HypoNavi is een offline hypotheekcalculator: hij berekent de maandlast met de annuïteitenformule, maakt het volledige aflossingsschema en toont de totale rentekosten. Je kunt meerdere aanbiedingen naast elkaar vergelijken en extra aflossingen simuleren. Zonder advertenties, zonder account en zonder dataverzameling.",
-  "inLanguage": "nl",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: Hypotheek Planner",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o.",
+      "inLanguage": "nl",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is HypoNavi gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt HypoNavi offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De belangrijkste functies werken zonder internetverbinding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toont HypoNavi advertenties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, de app toont geen advertenties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat gebeurt er met mijn gegevens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Op welke telefoons werkt HypoNavi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone met iOS 15.0 of nieuwer. Android-telefoons via Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">Gemaakt met ❤️ in Tsjechië door <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

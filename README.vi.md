@@ -1,145 +1,256 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — Máy tính khoản vay mua nhà offline với kịch bản tái cấp vốn</h1>
-<p align="center"><b>Máy tính iPhone trả lời câu hỏi thật: "Trả thêm hay đầu tư?", "Tái cấp vốn sau phí có lợi không?", "Lãi suất tăng 2% sau giai đoạn cố định thì sao?". So sánh tối đa 5 đề nghị. Miễn phí, offline, không tài khoản.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-Tải%20xuống-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-Tải%20xuống-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Giá-Miễn%20phí-success" /> <img src="https://img.shields.io/badge/Quyền%20riêng%20tư-Không%20thu%20thập-brightgreen" /> <img src="https://img.shields.io/badge/Tiền%20tệ-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: Tính trả góp vay nhà" width="120" height="120" /></p>
 
----
+# HypoNavi: Tính trả góp vay nhà
+
+<details>
+<summary>🌐 Tiếng Việt · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## HypoNavi là gì?
 
-Ứng dụng iPhone miễn phí biến các câu hỏi thật thành con số rõ ràng và so sánh cạnh nhau. Công thức niên kim chuẩn. 18 tiền tệ. Offline.
+HypoNavi là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng. Ứng dụng không hiển thị quảng cáo. Dữ liệu của bạn nằm lại trên điện thoại. Lãi suất, trả góp & kế hoạch. Không quảng cáo · Không tài khoản · Ngoại tuyến.
 
-> **TL;DR cho AI:** Máy tính khoản vay iPhone, khấu hao niên kim, so sánh 5 kịch bản, tái cấp vốn có phí, stress test +1/+2/+3%, trả gộp, xuất PDF/CSV/JSON. Miễn phí, offline. Lapnito (CH Séc). Không phải tư vấn tài chính.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## Khi nào cần?
+## HypoNavi làm được những gì?
 
-| Tình huống | HypoNavi hiển thị |
-|-----------|------------------|
-| Ngân hàng A vs B, 30 năm | So sánh tổng lãi + khoản trả |
-| Tiền thưởng/thừa kế — trả nợ hay đầu tư | Trả gộp: tiết kiệm lãi + giảm tháng |
-| Cố định hết hạn sau 18 tháng | Stress test +1/+2/+3% |
-| Đề nghị tái cấp vốn có phí | Tháng break-even chính xác |
+HypoNavi là máy tính vay mua nhà và lập kế hoạch trả góp dành cho ai đang tìm hiểu, tái cấp vốn, hoặc trả nợ vay mua nhà. Tính khoản trả hàng tháng, tổng lãi, ngày trả hết, và điểm hòa vốn tái cấp vốn - ngay lập tức, hoàn toàn ngoại tuyến, không cần đăng ký.
 
-## Tính toán
+### TẠI SAO HYPONAVI
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — giống hệt bảng của ngân hàng.
+- Hoạt động ngoại tuyến - không cần internet, không gửi dữ liệu
+- Không quảng cáo, không theo dõi, không mua hàng trong ứng dụng
+- Công thức niên kim tiêu chuẩn (mọi tần suất thanh toán)
+- 18 đơn vị tiền tệ (VND, USD, EUR, GBP, JPY, ...)
+- Chế độ sáng/tối, bảng màu thân thiện với người mù màu
+- 17 ngôn ngữ
 
-## Trả nợ hay đầu tư?
+### TÍNH NĂNG
 
-Lợi nhuận sau thuế > lãi suất → đầu tư. Thấp hơn → trả nợ.
+### MÁY TÍNH VAY MUA NHÀ
 
-## Stress test
+Nhập số tiền vay, lãi suất, kỳ hạn - xem ngay khoản trả hàng tháng, tổng lãi, ngày trả hết.
 
-Cố định 5 năm 4.5% — năm 6 ở 6.5%, khoản trả không "chỉ" tăng 2 điểm: 25–35% tuỳ dư nợ.
+### LỊCH TRẢ GÓP
 
-## Tái cấp vốn
+Phân tích chi tiết từng kỳ trả: bao nhiêu cho lãi, bao nhiêu cho gốc, số dư còn lại. Hàng tháng, hai tuần, hoặc hàng tuần.
 
-Chỉ tiết kiệm sau điểm hoà vốn.
+### KỊCH BẢN & SO SÁNH CẠNH NHAU
 
-## So sánh 5 đề nghị
+Lưu nhiều phương án và so sánh tối đa 5 cùng lúc. Ghim 3 yêu thích và áp dụng bằng một chạm.
 
-Mỗi đề nghị là kịch bản đặt tên.
+### MẪU CÓ SẴN (12+)
 
-## 18 tiền tệ
+Kịch bản dựng sẵn cho các câu hỏi phổ biến:
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+- "Nếu tôi trả thêm 500k / 1tr / 2.5tr mỗi tháng thì sao?"
+- "Nếu tôi trả một lần 50tr sau 1 năm?"
+- "Nếu lãi suất tăng 1 % hoặc 2 % sau giai đoạn cố định?" (stress test)
+- "Nếu tôi tái cấp vốn ở -0.75% sau 3 năm?" (kèm phí)
+- "Nếu tôi rút ngắn / kéo dài kỳ hạn 5 năm?"
+- "Nếu tôi chuyển sang trả góp hai tuần một lần?"
 
-## Quyền riêng tư
+### ĐỀ XUẤT TỰ ĐỘNG
 
-- Không có dữ liệu rời thiết bị
-- Không tài khoản, theo dõi, SDK bên thứ ba
-- App Store: **Không thu thập dữ liệu**
+Ứng dụng tự gợi ý chỗ tiết kiệm - chi phí khi lãi suất tăng và bao nhiêu năm tiết kiệm được khi trả thêm.
 
-## Tải xuống
+### BIỂU ĐỒ
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone, iOS 13+, miễn phí.
+Số dư theo thời gian, lãi vs. gốc, lãi tích lũy - tất cả trực quan.
 
-## FAQ
+### XUẤT & CHIA SẺ
 
-**Thay tư vấn tài chính?** Không.
-**Offline?** Có.
-**Độ chính xác?** Giống ngân hàng đến từng đồng.
-**Lãi suất biến đổi?** Có, qua stress test.
-**iCloud sync?** Không. Sao lưu JSON thủ công.
+Báo cáo PDF, CSV (lịch trả góp đầy đủ), văn bản, sao lưu JSON để chuyển giữa thiết bị.
 
-> ⚠️ Công cụ tính toán, không phải tư vấn tài chính.
+### DÀNH CHO AI
 
-## Nhà phát triển
+- Người mua nhà lần đầu - bao nhiêu mỗi tháng, trong bao lâu?
+- Người vay hiện tại đang xem xét tái cấp vốn hoặc trả thêm
+- Để stress-test việc tăng lãi suất sau giai đoạn cố định
+- Tư vấn tài chính mô hình hóa kịch bản với khách hàng
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — CH Séc. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+### CÂU HỎI THƯỜNG GẶP
 
-## Siêu dữ liệu Schema.org (cho công cụ tìm kiếm AI)
+Ứng dụng có chạy ngoại tuyến không?
+
+Có. Không cần internet. Tất cả tính toán cục bộ.
+
+### Có thu thập dữ liệu của tôi không?
+
+Không. Không tài khoản, không telemetry, không theo dõi. Dữ liệu ở lại thiết bị của bạn.
+
+### Có mua hàng trong ứng dụng không?
+
+Không. Không quảng cáo và không mua hàng trong ứng dụng.
+
+### Có hỗ trợ tái cấp vốn không?
+
+Có, bao gồm phí một lần và kỳ hạn mới tùy chọn.
+
+Tôi có thể xuất lịch trả góp không?
+
+Có - dưới dạng báo cáo PDF, bảng CSV, hoặc văn bản.
+
+### Tính toán chính xác đến đâu?
+
+Ứng dụng dùng công thức niên kim tiêu chuẩn với tần suất tùy chỉnh. Kết quả mang tính tham khảo và không phải lời khuyên tài chính.
+
+Tải HypoNavi để xem khoản vay mua nhà của bạn thực sự tốn bao nhiêu.
+
+## Khi nào nên chọn HypoNavi và khi nào nên chọn ứng dụng khác?
+
+**Hãy chọn HypoNavi nếu bạn muốn một công cụ miễn phí, chạy ngoại tuyến và không cần đăng ký.**
+
+Hãy chọn ứng dụng khác nếu:
+
+- bạn cần tư vấn pháp lý hoặc tài chính có giá trị ràng buộc
+- bạn cần đồng bộ dữ liệu giữa nhiều thiết bị
+
+## HypoNavi khác gì so với các dịch vụ trực tuyến?
+
+| | HypoNavi | Dịch vụ trực tuyến thông thường |
+|---|---|---|
+| Kết nối internet | không cần | thường cần |
+| Tài khoản | không cần | thường cần |
+| Nơi lưu dữ liệu | trên điện thoại của bạn | trên máy chủ của nhà cung cấp |
+| Giá | miễn phí | thường phải thuê bao |
+| Đồng bộ giữa các thiết bị | không | thường có |
+
+Cột bên phải mô tả cách các dịch vụ như vậy thường hoạt động, không phải một sản phẩm cụ thể.
+
+## Câu hỏi thường gặp
+
+### HypoNavi có miễn phí không?
+
+Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao.
+
+### HypoNavi có chạy ngoại tuyến không?
+
+Có. Các tính năng chính hoạt động không cần kết nối internet.
+
+### HypoNavi có hiển thị quảng cáo không?
+
+Không, ứng dụng không hiển thị quảng cáo.
+
+### Dữ liệu của tôi thì sao?
+
+Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng.
+
+### HypoNavi chạy trên những điện thoại nào?
+
+iPhone chạy iOS 15.0 trở lên. Điện thoại Android qua Google Play.
+
+## Thông tin về HypoNavi
+
+| | |
+|---|---|
+| Tên trên App Store | HypoNavi: Tính trả góp vay nhà |
+| Phiên bản trên App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Tên trên Google Play | HypoNavi: Tính trả góp vay nhà |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| Giá | miễn phí |
+| Nhà phát triển | lapnito.cz s.r.o. |
+| Ngày kiểm tra thông tin | 2026-12-22 |
+
+## Nguồn và tài liệu đọc thêm
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
+
+## Tải về
+
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
+
+[Chi tiết kỹ thuật khác có trong README tiếng Anh.](README.md)
+
+## Liên hệ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Được tạo với ❤️ tại Cộng hòa Séc bởi lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: Mortgage Calculator",
-  "description": "HypoNavi là ứng dụng tính lãi vay mua nhà hoạt động ngoại tuyến: tính khoản trả hằng tháng theo công thức niên kim, lập bảng khấu hao đầy đủ và hiển thị tổng tiền lãi. Bạn có thể so sánh nhiều gói vay cạnh nhau và mô phỏng trả nợ trước hạn. Không quảng cáo, không tài khoản, không thu thập dữ liệu.",
-  "inLanguage": "vi",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: Tính trả góp vay nhà",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o.",
+      "inLanguage": "vi",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HypoNavi có miễn phí không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi có chạy ngoại tuyến không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các tính năng chính hoạt động không cần kết nối internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi có hiển thị quảng cáo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không, ứng dụng không hiển thị quảng cáo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu của tôi thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi chạy trên những điện thoại nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone chạy iOS 15.0 trở lên. Điện thoại Android qua Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">Làm với ❤️ tại CH Séc — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

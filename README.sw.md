@@ -167,7 +167,7 @@ Paleti ya Wong rafiki kwa upofu wa rangi.
 
 [**App Store — HypoNavi: Mortgage Calculator**](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893)
 
-iPhone (iOS 13+) na Android. Bila malipo.
+iPhone (iOS 15+) na Android. Bila malipo.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
@@ -191,7 +191,7 @@ iPhone (iOS 13+) na Android. Bila malipo.
 
 ## Teknolojia
 
-- iOS 13+ (iPhone)
+- iOS 15+ (iPhone)
 - Injini ya ulipaji ya uhakika kwa fomula ya kawaida ya annuiti
 - Hifadhi ya ndani pekee (hakuna miito ya mtandao, hakuna uchanganuzi)
 - Lugha 17: AR, CS, EN, FR, DE, HI, ID, IT, JA, KO, PL, PT, RU, ZH, ES, TR, VI
@@ -213,12 +213,12 @@ iPhone (iOS 13+) na Android. Bila malipo.
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "HypoNavi: Mortgage Calculator",
-  "operatingSystem": "iOS 13",
+  "operatingSystem": "iOS 15, Android",
   "applicationCategory": "FinanceApplication",
   "applicationSubCategory": "MortgageCalculator",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "author": {"@type": "Organization", "name": "lapnito.cz s.r.o.", "url": "https://lapnito.cz"},
-  "softwareVersion": "1.0",
+  "softwareVersion": "2.0",
   "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
 }
 ```

@@ -1,0 +1,71 @@
+# HypoNavi: Mortgage Calculator
+
+> HypoNavi is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Mortgage calculator: monthly payments, refinance, amortization, scenarios.
+
+## Documentation
+
+- [README](README.md): what the app does, comparison, FAQ, facts
+- [Facts](docs/en/facts.md): names, versions, requirements, price, sources
+
+## Store pages
+
+- [App Store](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893): iPhone, iOS 15.0 or later, version 2.0
+- [Google Play](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner): Android, HypoNavi: Mortgage Calculator
+
+## Limits
+
+- Choose another app if you need binding legal or financial advice.
+- Choose another app if you need to sync data between several devices.
+
+## Languages
+
+- [English](README.md)
+- [Čeština](README.cs.md)
+- [Deutsch](README.de.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Italiano](README.it.md)
+- [Português (Brasil)](README.pt-BR.md)
+- [Português (Portugal)](README.pt-PT.md)
+- [Nederlands](README.nl.md)
+- [Polski](README.pl.md)
+- [Slovenčina](README.sk.md)
+- [Slovenščina](README.sl.md)
+- [Hrvatski](README.hr.md)
+- [Magyar](README.hu.md)
+- [Română](README.ro.md)
+- [Українська](README.uk.md)
+- [Русский](README.ru.md)
+- [Ελληνικά](README.el.md)
+- [Türkçe](README.tr.md)
+- [Dansk](README.da.md)
+- [Norsk bokmål](README.no.md)
+- [Svenska](README.sv.md)
+- [Suomi](README.fi.md)
+- [Català](README.ca.md)
+- [العربية](README.ar.md)
+- [עברית](README.he.md)
+- [اردو](README.ur.md)
+- [हिन्दी](README.hi.md)
+- [বাংলা](README.bn.md)
+- [मराठी](README.mr.md)
+- [ગુજરાતી](README.gu.md)
+- [ਪੰਜਾਬੀ](README.pa.md)
+- [தமிழ்](README.ta.md)
+- [తెలుగు](README.te.md)
+- [ಕನ್ನಡ](README.kn.md)
+- [മലയാളം](README.ml.md)
+- [ଓଡ଼ିଆ](README.or.md)
+- [ไทย](README.th.md)
+- [Tiếng Việt](README.vi.md)
+- [Bahasa Indonesia](README.id.md)
+- [Bahasa Melayu](README.ms.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+- [简体中文](README.zh-CN.md)
+- [繁體中文](README.zh-Hant.md)
+
+## Contact
+
+- Developer: lapnito.cz s.r.o., tom@lapnito.cz, https://lapnito.cz
+- Facts checked on 2026-12-22

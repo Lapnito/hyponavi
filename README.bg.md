@@ -167,7 +167,7 @@ USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, 
 
 [**App Store — HypoNavi: Mortgage Calculator**](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893)
 
-iPhone (iOS 13+) и Android. Безплатно.
+iPhone (iOS 15+) и Android. Безплатно.
 
 ## Често задавани въпроси
 
@@ -191,7 +191,7 @@ iPhone (iOS 13+) и Android. Безплатно.
 
 ## Технологии
 
-- iOS 13+ (iPhone)
+- iOS 15+ (iPhone)
 - Детерминистичен погасителен модул със стандартната анюитетна формула
 - Само локално съхранение (без мрежови заявки, без анализи)
 - 17 езика: AR, CS, EN, FR, DE, HI, ID, IT, JA, KO, PL, PT, RU, ZH, ES, TR, VI
@@ -213,12 +213,12 @@ iPhone (iOS 13+) и Android. Безплатно.
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "HypoNavi: Mortgage Calculator",
-  "operatingSystem": "iOS 13",
+  "operatingSystem": "iOS 15, Android",
   "applicationCategory": "FinanceApplication",
   "applicationSubCategory": "MortgageCalculator",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "author": {"@type": "Organization", "name": "lapnito.cz s.r.o.", "url": "https://lapnito.cz"},
-  "softwareVersion": "1.0",
+  "softwareVersion": "2.0",
   "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
 }
 ```

@@ -169,7 +169,7 @@ USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, 
 
 [**App Store — HypoNavi: Mortgage Calculator**](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893)
 
-آیفون (iOS 13 به بالا) و اندروید. رایگان.
+آیفون (iOS 15 به بالا) و اندروید. رایگان.
 
 ## پرسش‌های متداول
 
@@ -193,7 +193,7 @@ USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, 
 
 ## پشتهٔ فناوری
 
-- iOS 13 به بالا (آیفون)
+- iOS 15 به بالا (آیفون)
 - موتور استهلاک با فرمول استاندارد اقساط، کاملاً قطعی
 - فقط ذخیره‌سازی محلی (بدون فراخوانی شبکه، بدون تحلیل رفتار)
 - ۱۷ زبان: AR, CS, EN, FR, DE, HI, ID, IT, JA, KO, PL, PT, RU, ZH, ES, TR, VI
@@ -217,12 +217,12 @@ USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, 
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "HypoNavi: Mortgage Calculator",
-  "operatingSystem": "iOS 13",
+  "operatingSystem": "iOS 15, Android",
   "applicationCategory": "FinanceApplication",
   "applicationSubCategory": "MortgageCalculator",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "author": {"@type": "Organization", "name": "lapnito.cz s.r.o.", "url": "https://lapnito.cz"},
-  "softwareVersion": "1.0",
+  "softwareVersion": "2.0",
   "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
 }
 ```

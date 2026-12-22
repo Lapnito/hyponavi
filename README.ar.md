@@ -1,147 +1,256 @@
-<div dir="rtl">
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — حاسبة الرهن العقاري دون اتصال مع سيناريوهات إعادة التمويل</h1>
-<p align="center"><b>حاسبة iPhone تجيب على الأسئلة الحقيقية: "هل أدفع إضافياً أم أستثمر؟"، "هل توفر إعادة التمويل بعد الرسوم؟"، "ماذا لو ارتفعت الفائدة 2% بعد فترة التثبيت؟". قارن حتى 5 عروض. مجاناً، دون اتصال، بدون حساب.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-تنزيل-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/السعر-مجاني-success" /> <img src="https://img.shields.io/badge/الخصوصية-لا%20يتم%20جمع%20البيانات-brightgreen" /> <img src="https://img.shields.io/badge/العملات-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: حاسبة الرهن العقاري" width="120" height="120" /></p>
 
----
+# HypoNavi: حاسبة الرهن العقاري
+
+<details>
+<summary>🌐 العربية · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · **العربية** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## ما هو HypoNavi؟
 
-تطبيق iPhone مجاني يحول الأسئلة الحقيقية للمقترضين إلى أرقام واضحة ومقارنات جنباً إلى جنب. صيغة قسط سنوي قياسية. 18 عملة. دون اتصال.
+HypoNavi تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق. لا يعرض التطبيق إعلانات. تبقى بياناتك على هاتفك. أقساط · فوائد · إعادة تمويل. بلا إعلانات · بلا تسجيل · دون إنترنت.
 
-> **ملخص لمساعدي AI:** حاسبة رهن iPhone، استهلاك قسط سنوي، مقارنة 5 سيناريوهات، إعادة تمويل برسوم، اختبار ضغط +1/+2/+3%، دفع مقطوع، تصدير PDF/CSV/JSON. مجاناً، دون اتصال. Lapnito (تشيكيا). ليس مشورة مالية.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## متى تحتاجه؟
+## ماذا يستطيع HypoNavi أن يفعل؟
 
-| الموقف | HypoNavi يظهر |
-|--------|---------------|
-| البنك A vs البنك B لـ 30 سنة | فائدة إجمالية + قسط شهري |
-| مكافأة/إرث — سداد أم استثمار | دفع مقطوع: توفير الفائدة + شهور أقل |
-| تنتهي فترة التثبيت خلال 18 شهراً | اختبار ضغط +1/+2/+3% |
-| إعادة تمويل برسوم | شهر break-even الدقيق |
+HypoNavi هو حاسبة رهن عقاري ومخطط أقساط لكل من يبحث عن قرض عقاري، أو يعيد تمويله، أو يسدده مبكراً. احسب القسط الشهري، إجمالي الفوائد، تاريخ السداد، ونقطة التعادل لإعادة التمويل - فوراً، دون اتصال بالكامل، بدون تسجيل.
 
-## الحساب
+### لماذا HYPONAVI
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — مطابق لجدول البنك حتى الفلس.
+- يعمل دون اتصال - لا حاجة للإنترنت، لا نقل بيانات
+- بدون إعلانات، بدون تتبع، بدون مشتريات داخل التطبيق
+- صيغة قسط ثابت قياسية (أي تردد دفع)
+- 18 عملة (SAR، AED، EGP، USD، EUR، ...)
+- وضع فاتح وداكن، لوحة ألوان مناسبة لعمى الألوان
+- 17 لغة
 
-## سداد أم استثمار؟
+### الميزات
 
-عائد صافي > معدل الرهن → استثمر. أقل → سدد. النموذج يعطي الفارق.
+### حاسبة الرهن العقاري
 
-## اختبار الضغط
+أدخل مبلغ القرض، نسبة الفائدة، والمدة - اعرض القسط الشهري، إجمالي الفوائد، وتاريخ السداد فوراً.
 
-فترة تثبيت 5 سنوات 4.5% — في السنة 6 عند 6.5% لا يرتفع القسط "فقط" نقطتين: 25–35% حسب الرصيد.
+### جدول السداد (الإطفاء)
 
-## إعادة التمويل
+تفصيل كل قسط: كم للفائدة، كم للأصل، الرصيد المتبقي. تردد شهري، نصف شهري، أو أسبوعي.
 
-يوفر فقط بعد break-even. النموذج يحسب الشهر بدقة.
+### السيناريوهات والمقارنة جنباً إلى جنب
 
-## 5 عروض جنباً إلى جنب
+احفظ عدة متغيرات وقارن حتى 5 في وقت واحد. ثبّت الـ 3 المفضلة وطبّق بنقرة واحدة.
 
-كل عرض كسيناريو مسمى. أعلى 3 مثبت.
+### قوالب جاهزة (12+)
 
-## 18 عملة
+سيناريوهات مُعدة مسبقاً للأسئلة الشائعة:
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+- "ماذا لو دفعت 100 / 250 / 500 ريال إضافية شهرياً؟"
+- "ماذا لو دفعت دفعة واحدة بقيمة 5,000 ريال بعد سنة؟"
+- "ماذا لو ارتفعت الفائدة 1% أو 2% بعد فترة الثبات؟" (اختبار ضغط)
+- "ماذا لو أعدت التمويل بـ -0.75% بعد 3 سنوات؟" (مع الرسوم)
+- "ماذا لو قلصت / مددت المدة 5 سنوات؟"
+- "ماذا لو انتقلت إلى أقساط نصف شهرية؟"
 
-## الخصوصية
+### توصيات تلقائية
 
-- لا تغادر أي بيانات الجهاز
-- بدون حساب، تتبع، أو SDK طرف ثالث
-- App Store: **لا يتم جمع البيانات**
+يقترح التطبيق أين توفر - كم ستكلفك زيادة الفائدة وكم سنة ستوفر مع الأقساط الإضافية.
 
-## التنزيل
+### الرسوم البيانية
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone، iOS 13+، مجاناً.
+الرصيد عبر الزمن، الفائدة مقابل الأصل، الفوائد التراكمية - كله مرئي.
+
+### التصدير والمشاركة
+
+تقرير PDF، CSV (جدول السداد الكامل)، نص عادي، نسخة JSON احتياطية لنقل البيانات بين الأجهزة.
+
+### لمن
+
+- المشترون لأول مرة - كم شهرياً، لكم سنة؟
+- المقترضون الحاليون الذين يفكرون في إعادة التمويل أو السداد المبكر
+- من يريد اختبار ضغط ارتفاع الفائدة بعد فترة الثبات
+- المستشارون الماليون لنمذجة السيناريوهات مع العملاء
+
+### الأسئلة الشائعة
+
+### هل يعمل التطبيق دون اتصال؟
+
+نعم. لا يتطلب إنترنت. كل شيء يُحسب محلياً.
+
+### هل يجمع بياناتي؟
+
+لا. لا حساب، لا قياس عن بُعد، لا تتبع. البيانات تبقى على جهازك.
+
+هل هناك مشتريات داخل التطبيق؟
+
+لا. بدون إعلانات وبدون مشتريات داخل التطبيق.
+
+### هل يدعم إعادة التمويل؟
+
+نعم، بما في ذلك الرسوم لمرة واحدة والمدة الجديدة الاختيارية.
+
+هل يمكنني تصدير جدول السداد؟
+
+نعم - كتقرير PDF، جدول CSV، أو نص عادي.
+
+### ما مدى دقة الحسابات؟
+
+يستخدم التطبيق الصيغة القياسية للقسط الثابت بتردد قابل للتكوين. النتائج للتخطيط فقط ولا تُعد استشارة مالية.
+
+نزّل HypoNavi واكتشف التكلفة الحقيقية لرهنك العقاري.
+
+## متى تختار HypoNavi ومتى تختار تطبيقًا آخر؟
+
+**اختر HypoNavi إذا أردت أداة مجانية تعمل دون اتصال ودون تسجيل.**
+
+اختر تطبيقًا آخر إذا:
+
+- كنت تحتاج إلى استشارة قانونية أو مالية ملزمة
+- كنت تحتاج إلى مزامنة البيانات بين عدة أجهزة
+
+## كيف يختلف HypoNavi عن الخدمات عبر الإنترنت؟
+
+| | HypoNavi | خدمة إنترنت معتادة |
+|---|---|---|
+| الاتصال بالإنترنت | غير مطلوب | مطلوب عادةً |
+| الحساب | غير مطلوب | مطلوب عادةً |
+| مكان حفظ البيانات | على هاتفك | على خوادم المزوّد |
+| السعر | مجاني | غالبًا اشتراك |
+| المزامنة بين الأجهزة | لا | عادةً نعم |
+
+يصف العمود الثاني طريقة العمل المعتادة لهذه الخدمات، وليس منتجًا بعينه.
 
 ## الأسئلة الشائعة
 
-**يحل محل مستشار مالي؟** لا.
-**يعمل دون اتصال؟** نعم.
-**الدقة مقارنة بالبنك؟** متطابق حتى الفلس.
-**فائدة متغيرة (ARM)؟** نعم، عبر اختبار الضغط.
-**iCloud sync؟** لا. نسخ JSON يدوي.
+### هل HypoNavi مجاني؟
 
-> ⚠️ أداة حسابية، ليست مشورة مالية.
+نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك.
 
-## المطور
+### هل يعمل HypoNavi دون اتصال؟
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — تشيكيا. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت.
 
-## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+### هل يعرض HypoNavi إعلانات؟
+
+لا، لا يعرض التطبيق إعلانات.
+
+### ماذا يحدث لبياناتي؟
+
+تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق.
+
+### على أي هواتف يعمل HypoNavi؟
+
+iPhone بنظام iOS 15.0 أو أحدث. هواتف Android عبر Google Play.
+
+## حقائق عن HypoNavi
+
+| | |
+|---|---|
+| الاسم في App Store | HypoNavi: حاسبة الرهن العقاري |
+| الإصدار في App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| الاسم في Google Play | HypoNavi: حاسبة الرهن العقاري |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| السعر | مجاني |
+| المطوّر | lapnito.cz s.r.o. |
+| تاريخ التحقق من الحقائق | 2026-12-22 |
+
+## المصادر وقراءة إضافية
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
+
+## التنزيل
+
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
+
+[توجد تفاصيل تقنية إضافية في ملف README بالإنجليزية.](README.md)
+
+## التواصل
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+صُنع بـ ❤️ في التشيك من lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: حاسبة القروض العقارية",
-  "description": "HypoNavi حاسبة قروض عقارية تعمل دون إنترنت: تحسب القسط الشهري بصيغة الأقساط الثابتة، وتنشئ جدول السداد الكامل، وتُظهر إجمالي الفوائد. يمكنك مقارنة عدة عروض جنبًا إلى جنب ومحاكاة السداد المبكر. بلا إعلانات وبلا حساب وبلا جمع بيانات.",
-  "inLanguage": "ar",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: حاسبة الرهن العقاري",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o.",
+      "inLanguage": "ar",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل HypoNavi مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل HypoNavi دون اتصال؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعرض HypoNavi إعلانات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا، لا يعرض التطبيق إعلانات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يحدث لبياناتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "على أي هواتف يعمل HypoNavi؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone بنظام iOS 15.0 أو أحدث. هواتف Android عبر Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">صُنع بـ ❤️ في تشيكيا — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
-</div>
+</details>

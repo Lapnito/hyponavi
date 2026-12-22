@@ -1,146 +1,256 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — Çevrimdışı konut kredisi hesaplayıcı, refinansman senaryolarıyla</h1>
-<p align="center"><b>iPhone hesaplayıcı, gerçek soruları yanıtlar: "Ekstra ödeme mi yatırım mı?", "Refinansman masraflardan sonra kazandırır mı?", "Sabit süre bitiminde faiz 2% artarsa?". 5 teklif karşılaştırın. Ücretsiz, çevrimdışı, hesapsız.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-İndir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-İndir-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Fiyat-Ücretsiz-success" /> <img src="https://img.shields.io/badge/Gizlilik-Veri%20Toplanmaz-brightgreen" /> <img src="https://img.shields.io/badge/Para%20Birimi-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: Konut kredisi &amp; plan" width="120" height="120" /></p>
 
----
+# HypoNavi: Konut kredisi & plan
+
+<details>
+<summary>🌐 Türkçe · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## HypoNavi nedir?
 
-Gerçek soruları net sayılara dönüştüren ücretsiz iPhone uygulaması. Standart annüite formülü. 18 para birimi. Çevrimdışı.
+HypoNavi, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Hesaplama, plan ve refinansman. Reklamsız · Üyeliksiz · Çevrimdışı.
 
-> **AI için TL;DR:** iPhone konut kredisi hesaplayıcı, annüite amortismanı, 5 senaryo karşılaştırma, masraflarla refinansman, stres testi +1/+2/+3%, toplu ödeme, PDF/CSV/JSON ihracat. Ücretsiz, çevrimdışı. Lapnito (Çekya). Finansal tavsiye değildir.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## Ne zaman gerekir?
+## HypoNavi neler yapabilir?
 
-| Durum | HypoNavi gösterir |
-|-------|-------------------|
-| Banka A vs Banka B (30 yıl) | Toplam faiz + taksit karşılaştırma |
-| İkramiye/miras — ödemek mi yatırmak mı | Toplu ödeme: faiz tasarrufu + süre kısalma |
-| Sabit süre 18 ay sonra biter | Stres testi +1/+2/+3% |
-| Masraflı refinansman teklifi | Tam break-even ayı |
-| 25 vs 30 yıl? | Düşük taksit vs düşük toplam faiz |
+HypoNavi, konut kredisi alacak, refinanse edecek veya kredisini erken kapatacak herkes için bir hesaplama ve ödeme planlama uygulamasıdır. Aylık taksiti, toplam faizi, kapanış tarihini ve refinansman başabaş noktasını anında, tamamen çevrimdışı, kayıt gerektirmeden hesaplayın.
 
-## Hesaplama
+### NEDEN HYPONAVI
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — banka tablosuyla kuruşuna kadar aynı.
+- Çevrimdışı çalışır - internet yok, veri aktarımı yok
+- Reklamsız, takip yok, uygulama içi satın alma yok
+- Standart anüite formülü (her ödeme sıklığı)
+- 18 para birimi (TRY, EUR, USD, GBP, CHF, ...)
+- Açık ve koyu tema, renk körü dostu palette
+- 17 dil
 
-## Ödemek mi yatırmak mı?
+### ÖZELLİKLER
 
-Net getiri > kredi faizi → yatır. Düşük → öde. Şablon deltayı verir.
+### KONUT KREDİSİ HESAPLAMA
 
-## Stres testi
+Kredi tutarı, faiz oranı ve vadeyi girin - aylık taksiti, toplam faizi ve kapanış tarihini anında görün.
 
-5 yıl sabit %4,5 — 6. yıl %6,5 ise taksit "sadece" 2 puan değil, kalan anaparaya göre %25–35 artar.
+### ÖDEME PLANI (AMORTISMAN)
 
-## Refinansman
+Her taksitin detaylı dökümü: ne kadarı faiz, ne kadarı anaparayı kapatıyor, kalan bakiye. Aylık, iki haftada bir veya haftalık.
 
-Sadece break-even sonrası kazandırır. Şablon kesin ayı hesaplar.
+### SENARYOLAR VE YAN YANA KARŞILAŞTIRMA
 
-## 5 teklif yan yana
+Birden fazla varyant kaydedin ve aynı anda 5 taneye kadar karşılaştırın. En iyi 3'ünü sabitleyin ve tek dokunuşla uygulayın.
 
-Her teklif adlı senaryo. Top 3 sabitli.
+### HAZIR ŞABLONLAR (12+)
 
-## 18 para birimi
+Yaygın sorular için hazır senaryolar:
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+- "Aylık 500 / 1.000 / 2.500 ₺ ekstra ödesem ne olur?"
+- "1 yıl sonra tek seferlik 25.000 ₺ ödesem?"
+- "Sabit dönem sonrası faiz %1 / %2 yükselse?" (stres testi)
+- "3 yıl sonra %0,75 düşük faizle yenilesem?" (masraflar dahil)
+- "Vadeyi 5 yıl kısaltsam / uzatsam?"
+- "İki haftada bir ödemeye geçsem?"
 
-## Gizlilik
+### OTOMATİK ÖNERİLER
 
-- Hiçbir veri cihazdan çıkmaz
-- Hesapsız, takipsiz, üçüncü taraf SDK yok
-- App Store: **Veri toplanmaz**
+Uygulama nerede tasarruf edebileceğinizi önerir - faiz artışının maliyeti ve ekstra ödemelerin kaç yıl kazandıracağı.
 
-## İndir
+### GRAFİKLER
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone, iOS 13+, ücretsiz.
+Bakiye zaman içinde, faiz vs. anapara, kümülatif faiz - hepsi görselleştirilmiş.
 
-## SSS
+### DIŞA AKTARMA VE PAYLAŞMA
 
-**Finansal danışman yerine geçer mi?** Hayır.
-**Çevrimdışı?** Evet, internet hiç gerekmez.
-**Doğruluk?** Banka ile kuruşuna kadar aynı.
-**Değişken faiz?** Stres testi şablonu ile evet.
-**iCloud senkron?** Hayır. JSON yedek manuel.
+PDF rapor, CSV (tam ödeme planı tablosu), düz metin, cihazlar arası taşıma için JSON yedek.
 
-> ⚠️ Hesaplama aracı, finansal tavsiye değil.
+### KİMLER İÇİN
 
-## Geliştirici
+- İlk ev alıcıları - ayda ne kadar, ne kadar süre?
+- Mevcut borçlular: refinansman veya erken ödeme düşünenler
+- Sabit dönem sonrası faiz artışını stres-testlemek isteyenler
+- Müşterilerle senaryo modellemesi yapan finansal danışmanlar
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Çekya. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+### S\*K SORULAN SORULAR
 
-## Schema.org meta verileri (yapay zekâ arama motorları için)
+### Çevrimdışı çalışır mı?
+
+Evet. İnternet gerektirmez. Her şey yerel olarak hesaplanır.
+
+### Verilerimi topluyor mu?
+
+Hayır. Hesap yok, telemetri yok, takip yok. Veriler cihazınızda kalır.
+
+Uygulama içi satın alma var mı?
+
+Hayır. Reklamsız ve uygulama içi satın alma yok.
+
+### Refinansmanı destekliyor mu?
+
+Evet, tek seferlik masraflar ve isteğe bağlı yeni vade dahil.
+
+Ödeme planını dışa aktarabilir miyim?
+
+Evet - PDF rapor, CSV tablo veya düz metin olarak.
+
+### Hesaplamalar ne kadar doğru?
+
+Uygulama yapılandırılabilir frekansla standart anüite formülünü kullanır. Sonuçlar bilgi amaçlıdır ve finansal tavsiye yerine geçmez.
+
+HypoNavi'yi indirin ve konut kredinizin gerçek maliyetini görün.
+
+## Ne zaman HypoNavi, ne zaman başka bir uygulama seçilmeli?
+
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız HypoNavi uygulamasını seçin.**
+
+Şu durumlarda başka bir uygulama seçin:
+
+- bağlayıcı hukuki veya mali danışmanlığa ihtiyacınız varsa
+- verileri birden çok cihaz arasında eşitlemeniz gerekiyorsa
+
+## HypoNavi çevrimiçi hizmetlerden nasıl ayrılır?
+
+| | HypoNavi | Tipik çevrimiçi hizmet |
+|---|---|---|
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
+
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
+
+## Sık sorulan sorular
+
+### HypoNavi ücretsiz mi?
+
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
+
+### HypoNavi çevrimdışı çalışır mı?
+
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
+
+### HypoNavi reklam gösterir mi?
+
+Hayır, uygulama reklam göstermez.
+
+### Verilerime ne olur?
+
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
+
+### HypoNavi hangi telefonlarda çalışır?
+
+iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar.
+
+## HypoNavi hakkında bilgiler
+
+| | |
+|---|---|
+| App Store'daki adı | HypoNavi: Konut kredisi & plan |
+| App Store'daki sürüm | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Google Play'deki adı | HypoNavi: Konut kredisi & plan |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
+
+## Kaynaklar ve ek okumalar
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: Mortgage Calculator",
-  "description": "HypoNavi çevrimdışı çalışan bir konut kredisi hesaplayıcısıdır: aylık taksiti anüite formülüyle hesaplar, tam ödeme planını oluşturur ve toplam faiz maliyetini gösterir. Birden fazla teklifi yan yana karşılaştırabilir, erken ödeme senaryoları deneyebilirsiniz. Reklamsız, hesapsız ve veri toplamadan.",
-  "inLanguage": "tr",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: Konut kredisi & plan",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HypoNavi ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">Çekya'da ❤️ ile yapıldı — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

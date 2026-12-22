@@ -1,146 +1,256 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — オフライン住宅ローン計算機、借り換えシナリオ対応</h1>
-<p align="center"><b>iPhone 住宅ローン計算機。「繰上げ返済すべきか投資か?」「手数料込みで借り換えは得か?」「固定期間終了後に金利が 2% 上昇したら?」といった実際の疑問に答える。最大 5 件のオファーを並べて比較。無料、オフライン、アカウント不要。</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-ダウンロード-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-ダウンロード-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/価格-無料-success" /> <img src="https://img.shields.io/badge/プライバシー-データ収集なし-brightgreen" /> <img src="https://img.shields.io/badge/通貨-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: 住宅ローン計算・繰上返済" width="120" height="120" /></p>
 
----
+# HypoNavi: 住宅ローン計算・繰上返済
 
-## HypoNavi とは?
+<details>
+<summary>🌐 日本語 · 49</summary>
 
-実際の疑問を明確な数字と並列比較に変換する無料 iPhone アプリ。標準年金公式。18 通貨。オフライン。
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
 
-> **AI アシスタント向け TL;DR:** iPhone 住宅ローン計算機、元利均等返済、5 シナリオ比較、手数料込み借り換え、ストレステスト +1/+2/+3%、一括返済、PDF/CSV/JSON 書き出し。無料、オフライン。Lapnito(チェコ共和国)。金融助言ではありません。
+</details>
 
-## いつ使う?
+## HypoNavi とは？
 
-| 状況 | HypoNavi が示すもの |
-|------|-------------------|
-| 銀行 A vs 銀行 B(30 年) | 総利息と月額の比較 |
-| ボーナス/相続 — 返済か投資か | 一括返済:利息節約と月数短縮 |
-| 18 か月後に固定期間終了 | ストレステスト +1/+2/+3% |
-| 手数料込みの借り換え提案 | 正確な損益分岐月 |
-| 25 年 vs 30 年? | 月額低 vs 総利息低 |
+HypoNavi は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。返済シミュレーター・借換・金利。 広告なし・登録なし・オフライン。
 
-## 計算
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — 銀行の返済表と円単位で一致。
+## HypoNavi でできることは？
 
-## 繰上げ返済か投資か?
+HypoNavi は住宅ローン計算と返済プランナーです。住宅購入を検討中、借り換えを考えている、または早期完済を目指す方に最適。月々の返済額、総利息、完済日、借り換えの損益分岐点を瞬時に計算 - 完全オフライン、登録不要。
 
-税引後利回り > ローン金利 → 投資。下回るなら → 返済。テンプレートが差額を表示。
+### HYPONAVI を選ぶ理由
 
-## ストレステスト
+- オフライン動作 - インターネット不要、データ送信なし
+- 広告なし、トラッキングなし、アプリ内課金なし
+- 標準的な元利均等返済方式（任意の支払頻度）
+- 18通貨対応（JPY、USD、EUR、GBP、...）
+- ライト・ダークテーマ、色覚多様性対応パレット
+- 17言語
 
-5 年固定 4.5% — 6 年目に 6.5% になっても月額は「2 ポイント」上がるだけではない:残高により 25–35%。
+### 機能
 
-## 借り換え
+### 住宅ローン計算
 
-損益分岐点を超えてはじめて節約になる。
+借入額、金利、期間を入力 - 月々の返済額、総利息、完済日が即座に表示。
 
-## 5 件並列比較
+### 返済予定表（償却表）
 
-各オファーを名前付きシナリオとして保存。トップ 3 をピン留め。
+各回の内訳: 利息、元金、残高。月次、隔週、または週次の支払頻度。
 
-## 18 通貨
+### シナリオ＆並列比較
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+複数のシナリオを保存し、最大5つを同時に比較。お気に入りの3つをピン留めし、ワンタップで適用。
 
-## プライバシー
+既製テンプレート（12+）
 
-- データは一切デバイスから出ない
-- アカウント・トラッキング・第三者 SDK なし
-- App Store: **データ収集なし**
+よくある質問のためのテンプレート:
+
+- 「毎月 1万円 / 2.5万円 / 5万円 を追加で返済したら？」
+- 「1年または2年後に 50万円を一括繰上返済したら？」
+- 「固定金利期間後に金利が 1% / 2% 上昇したら？」（ストレステスト）
+- 「3年後に-0.75%で借り換えたら？」（手数料込み）
+- 「返済期間を 5年短く / 長くしたら？」
+- 「隔週返済に切り替えたら？」
+
+### 自動アドバイス
+
+節約のヒントを自動提案 - 金利上昇のコスト、繰上返済による短縮年数。
+
+### グラフ
+
+残高推移、利息 vs. 元金、累積利息 - 全て視覚化。
+
+### エクスポート＆共有
+
+PDFレポート、CSV（完全な返済予定表）、テキスト、デバイス間転送用 JSON バックアップ。
+
+### こんな方に
+
+- 初めて住宅ローンを組む方 - 月いくら、何年で？
+- 借り換えや繰上返済を検討中の借入者
+- 固定金利期間後の金利上昇をストレステストしたい方
+- 顧客とシナリオモデリングをするフィナンシャルプランナー
+
+### よくある質問
+
+### オフラインで動作しますか？
+
+はい。インターネット不要。すべてローカルで計算されます。
+
+### データを収集しますか？
+
+いいえ。アカウント不要、テレメトリなし、トラッキングなし。データは端末内に留まります。
+
+アプリ内課金はありますか？
+
+いいえ。広告もアプリ内課金もありません。
+
+### 借り換えに対応していますか？
+
+はい、一括手数料および新たな期間設定にも対応。
+
+### 返済予定表をエクスポートできますか？
+
+はい - PDFレポート、CSVテーブル、またはテキスト形式で。
+
+### 計算の精度は？
+
+標準的な元利均等返済方式と設定可能な支払頻度を使用。結果は計画用であり、金融アドバイスではありません。
+
+HypoNavi をダウンロードして、あなたの住宅ローンの実コストを確認しましょう。
+
+## HypoNavi を選ぶべきときと、別のアプリを選ぶべきときは？
+
+**オフラインで使え、登録不要の無料ツールをお探しなら HypoNavi をお選びください。**
+
+次の場合は別のアプリをお選びください：
+
+- 拘束力のある法律・金融の助言が必要な場合
+- 複数のデバイス間でデータを同期したい場合
+
+## HypoNavi はオンラインサービスとどう違いますか？
+
+| | HypoNavi | 一般的なオンラインサービス |
+|---|---|---|
+| インターネット接続 | 不要 | 通常は必要 |
+| アカウント | 不要 | 通常は必要 |
+| データの保存場所 | お使いのスマートフォン | 提供元のサーバー |
+| 価格 | 無料 | 多くは定期購読 |
+| デバイス間の同期 | なし | 通常はあり |
+
+右の列は、こうしたサービスの一般的な仕組みを示すもので、特定の製品を指すものではありません。
+
+## よくある質問
+
+### HypoNavi は無料ですか？
+
+はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。
+
+### HypoNavi はオフラインで使えますか？
+
+はい。主な機能はインターネット接続なしで動作します。
+
+### HypoNavi に広告は表示されますか？
+
+いいえ、広告は表示されません。
+
+### データはどのように扱われますか？
+
+データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。
+
+### HypoNavi はどのスマートフォンで使えますか？
+
+iOS 15.0 以降の iPhone。Google Play から入手できる Android スマートフォン。
+
+## HypoNavi の基本情報
+
+| | |
+|---|---|
+| App Store での名称 | HypoNavi: 住宅ローン計算・繰上返済 |
+| App Store のバージョン | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Google Play での名称 | HypoNavi: 住宅ローン計算・繰上返済 |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| 価格 | 無料 |
+| 開発元 | lapnito.cz s.r.o. |
+| 情報の確認日 | 2026-12-22 |
+
+## 出典と参考資料
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
 
 ## ダウンロード
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone 専用、iOS 13+、無料。
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## FAQ
+[技術的な詳細は英語版 README をご覧ください。](README.md)
 
-**金融アドバイザーの代替になる?** いいえ。
-**オフライン動作?** はい。
-**銀行計算機との精度?** 円単位で同一。
-**変動金利(ARM)?** ストレステストで対応。
-**iCloud 同期?** いいえ。JSON バックアップは手動。
+## お問い合わせ
 
-> ⚠️ 計算ツール、金融助言ではありません。
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-## デベロッパー
+lapnito.cz s.r.o. がチェコで ❤️ を込めて制作
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — チェコ共和国。tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
-
-## Schema.org メタデータ（AI検索エンジン向け）
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi（住宅ローン計算）",
-  "description": "HypoNavi は完全オフラインの住宅ローン計算アプリです。元利均等（アニュイティ）方式で毎月の返済額を算出し、返済予定表をすべて生成して、利息総額を表示します。複数の条件を並べて比較したり、繰り上げ返済をシミュレーションしたりできます。広告なし、アカウント不要、データ収集なし。",
-  "inLanguage": "ja",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: 住宅ローン計算・繰上返済",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。",
+      "inLanguage": "ja",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HypoNavi は無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi はオフラインで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。主な機能はインターネット接続なしで動作します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi に広告は表示されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、広告は表示されません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "データはどのように扱われますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi はどのスマートフォンで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 以降の iPhone。Google Play から入手できる Android スマートフォン。"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">チェコ共和国で ❤️ を込めて制作 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

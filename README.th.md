@@ -1,145 +1,195 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — เครื่องคำนวณสินเชื่อบ้านแบบออฟไลน์ พร้อมสถานการณ์รีไฟแนนซ์</h1>
-<p align="center"><b>เครื่องคำนวณ iPhone ที่ตอบคำถามจริง: "จ่ายเพิ่มหรือลงทุน?", "รีไฟแนนซ์หลังหักค่าธรรมเนียมประหยัดจริงไหม?", "ถ้าอัตราดอกเบี้ยขึ้น 2% หลังหมดช่วงคงที่ล่ะ?". เปรียบเทียบสูงสุด 5 ข้อเสนอ ฟรี ออฟไลน์ ไม่ต้องสมัครบัญชี</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-ดาวน์โหลด-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-ดาวน์โหลด-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/ราคา-ฟรี-success" /> <img src="https://img.shields.io/badge/ความเป็นส่วนตัว-ไม่เก็บข้อมูล-brightgreen" /> <img src="https://img.shields.io/badge/สกุลเงิน-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi คำนวณสินเชื่อบ้าน" width="120" height="120" /></p>
 
----
+# HypoNavi คำนวณสินเชื่อบ้าน
+
+<details>
+<summary>🌐 ไทย · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · **ไทย** · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## HypoNavi คืออะไร?
 
-แอป iPhone ฟรีที่เปลี่ยนคำถามจริงให้เป็นตัวเลขชัดเจนและการเปรียบเทียบเคียงข้าง ใช้สูตรเงินรายปีมาตรฐาน 18 สกุลเงิน ออฟไลน์
+HypoNavi เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o. ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป แอปไม่แสดงโฆษณา ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ โปะบ้าน รีไฟแนนซ์ ปิดหนี้. ไม่มีโฆษณา · ไม่ต้องสมัคร · ออฟไลน์
 
-> **TL;DR สำหรับ AI:** เครื่องคำนวณสินเชื่อบ้าน iPhone, การผ่อนแบบเงินรายปี, เปรียบเทียบ 5 สถานการณ์, รีไฟแนนซ์พร้อมค่าธรรมเนียม, สตรีสเทสต์ +1/+2/+3%, ชำระก้อน, ส่งออก PDF/CSV/JSON ฟรี ออฟไลน์ Lapnito (สาธารณรัฐเช็ก) ไม่ใช่คำแนะนำทางการเงิน
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## เมื่อใดต้องการ?
+## HypoNavi ทำอะไรได้บ้าง?
 
-| สถานการณ์ | HypoNavi แสดง |
-|----------|---------------|
-| ธนาคาร A vs B (30 ปี) | เปรียบเทียบดอกเบี้ยรวม + ค่างวด |
-| โบนัส/มรดก — จ่ายหนี้หรือลงทุน | ชำระก้อน: ประหยัดดอกเบี้ย + ลดเดือน |
-| หมดช่วงคงที่ใน 18 เดือน | สตรีสเทสต์ +1/+2/+3% |
-| ข้อเสนอรีไฟแนนซ์มีค่าธรรมเนียม | เดือนคุ้มทุนที่แม่นยำ |
+HypoNavi คำนวณค่างวดรายเดือน ดอกเบี้ยรวม และวันที่คุณจะปลอดหนี้ — ทันที ออฟไลน์ และไม่ต้องสมัครสมาชิก
 
-## การคำนวณ
+### ทำไมต้อง HYPONAVI
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — เหมือนตารางผ่อนของธนาคารถึงสตางค์
+- ใช้งานออฟไลน์ ข้อมูลไม่ออกจากเครื่อง
+- ไม่มีโฆษณา ไม่มีการติดตาม ไม่มีการซื้อในแอป
+- คำนวณแบบมาตรฐาน เลือกผ่อนรายเดือน รายสองสัปดาห์ หรือรายสัปดาห์
+- รองรับ 18 สกุลเงิน ธีมสว่างและมืด
 
-## ผ่อนหรือลงทุน?
+### สิ่งที่คุณจะได้
 
-ผลตอบแทนสุทธิ > อัตราสินเชื่อ → ลงทุน ต่ำกว่า → ผ่อน
+- ค่างวด ดอกเบี้ยรวม และวันปิดหนี้ในไม่กี่วินาที
+- ตารางผ่อนชำระเต็มรูปแบบ: ดอกเบี้ย เงินต้น ยอดคงเหลือ
+- แปดเครื่องมือ: กู้ได้เท่าไร ภาระหนี้ต่อรายได้ ประกันสินเชื่อ ส่วนของเจ้าของ ค่าปรับปิดก่อนกำหนด ภาษีที่ดิน ค่าใช้จ่ายในการโอน เช่าหรือซื้อ
+- บันทึกหลายสถานการณ์และเทียบพร้อมกันได้ถึงห้าแบบ
+- จ่ายเพิ่ม ดอกเบี้ยเปลี่ยนหลังหมดช่วงคงที่ และรีไฟแนนซ์พร้อมจุดคุ้มทุน
+- กราฟ: ยอดคงเหลือ ดอกเบี้ยเทียบเงินต้น และยอดสะสม
+- โหมดอธิบาย: สูตร ค่าที่คุณกรอก ผลลัพธ์ก่อนปัดเศษ และกฎการปัดเศษ
+- เตือนก่อนดอกเบี้ยคงที่จะหมด และส่งออกเป็น PDF, CSV หรือข้อความ
 
-## สตรีสเทสต์
+HypoNavi เป็นเครื่องคำนวณและเครื่องมือวางแผน ไม่ได้ปล่อยสินเชื่อ และตัวเลขทั้งหมดเป็นการประมาณเพื่อการวางแผน ไม่ใช่คำแนะนำทางการเงิน
 
-คงที่ 5 ปี 4.5% — ปีที่ 6 ที่ 6.5% ค่างวดไม่ได้ขึ้น "แค่" 2 จุด: 25–35% ตามยอดคงเหลือ
+## ควรเลือก HypoNavi เมื่อใด และควรเลือกแอปอื่นเมื่อใด?
 
-## รีไฟแนนซ์
+**เลือก HypoNavi หากคุณต้องการเครื่องมือฟรีที่ใช้ออฟไลน์ได้และไม่ต้องลงทะเบียน**
 
-ประหยัดเฉพาะหลังคุ้มทุน
+เลือกแอปอื่นหาก:
 
-## เปรียบเทียบ 5 ข้อเสนอ
+- คุณต้องการคำปรึกษาทางกฎหมายหรือการเงินที่มีผลผูกพัน
+- คุณต้องซิงค์ข้อมูลระหว่างหลายอุปกรณ์
 
-แต่ละข้อเสนอบันทึกเป็นสถานการณ์ที่มีชื่อ
+## HypoNavi ต่างจากบริการออนไลน์อย่างไร?
 
-## 18 สกุลเงิน
+| | HypoNavi | บริการออนไลน์ทั่วไป |
+|---|---|---|
+| การเชื่อมต่ออินเทอร์เน็ต | ไม่จำเป็น | มักจำเป็น |
+| บัญชี | ไม่จำเป็น | มักจำเป็น |
+| ที่เก็บข้อมูล | ในโทรศัพท์ของคุณ | บนเซิร์ฟเวอร์ของผู้ให้บริการ |
+| ราคา | ฟรี | มักเป็นแบบสมัครสมาชิก |
+| การซิงค์ระหว่างอุปกรณ์ | ไม่มี | มักมี |
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
-
-## ความเป็นส่วนตัว
-
-- ไม่มีข้อมูลออกจากเครื่อง
-- ไม่มีบัญชี ติดตาม หรือ SDK ภายนอก
-- App Store: **ไม่เก็บข้อมูล**
-
-## ดาวน์โหลด
-
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone เท่านั้น, iOS 13+, ฟรี
+คอลัมน์ขวาอธิบายว่าบริการประเภทนี้ทำงานโดยทั่วไปอย่างไร ไม่ได้หมายถึงผลิตภัณฑ์ใดโดยเฉพาะ
 
 ## คำถามที่พบบ่อย
 
-**แทนที่ปรึกษาการเงินได้?** ไม่
-**ออฟไลน์?** ใช่
-**ความแม่นยำเทียบกับธนาคาร?** เหมือนกันถึงสตางค์
-**อัตราผันแปร?** ใช้สตรีสเทสต์
-**iCloud sync?** ไม่ สำรอง JSON ด้วยตนเอง
+### HypoNavi ฟรีหรือไม่?
 
-> ⚠️ เครื่องมือคำนวณ ไม่ใช่คำแนะนำทางการเงิน
+ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก
 
-## ผู้พัฒนา
+### HypoNavi ใช้ออฟไลน์ได้หรือไม่?
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — สาธารณรัฐเช็ก tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต
 
-## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+### HypoNavi มีโฆษณาหรือไม่?
+
+ไม่มี แอปไม่แสดงโฆษณา
+
+### เกิดอะไรขึ้นกับข้อมูลของฉัน?
+
+ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป
+
+### HypoNavi ใช้ได้กับโทรศัพท์รุ่นใด?
+
+iPhone ที่ใช้ iOS 15.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play
+
+## ข้อเท็จจริงเกี่ยวกับ HypoNavi
+
+| | |
+|---|---|
+| ชื่อใน App Store | HypoNavi คำนวณสินเชื่อบ้าน |
+| เวอร์ชันใน App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| ชื่อใน Google Play | HypoNavi คำนวณสินเชื่อบ้าน |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| ราคา | ฟรี |
+| ผู้พัฒนา | lapnito.cz s.r.o. |
+| วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
+
+## แหล่งข้อมูลและอ่านเพิ่มเติม
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
+
+## ดาวน์โหลด
+
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
+
+[รายละเอียดทางเทคนิคเพิ่มเติมอยู่ใน README ภาษาอังกฤษ](README.md)
+
+## ติดต่อ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+สร้างด้วย ❤️ ในสาธารณรัฐเช็กโดย lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: เครื่องคำนวณสินเชื่อบ้าน",
-  "description": "HypoNavi คือเครื่องคำนวณสินเชื่อบ้านที่ทำงานออฟไลน์ คำนวณค่างวดรายเดือนด้วยสูตรเงินงวดคงที่ สร้างตารางผ่อนชำระแบบเต็ม และแสดงดอกเบี้ยรวมที่ต้องจ่าย เปรียบเทียบหลายข้อเสนอเคียงกันและจำลองการโปะเงินต้นได้ ไม่มีโฆษณา ไม่ต้องสมัครบัญชี และไม่เก็บข้อมูล",
-  "inLanguage": "th",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi คำนวณสินเชื่อบ้าน",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o.",
+      "inLanguage": "th",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HypoNavi ฟรีหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi ใช้ออฟไลน์ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi มีโฆษณาหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่มี แอปไม่แสดงโฆษณา"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เกิดอะไรขึ้นกับข้อมูลของฉัน?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HypoNavi ใช้ได้กับโทรศัพท์รุ่นใด?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone ที่ใช้ iOS 15.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">สร้างด้วย ❤️ ในสาธารณรัฐเช็ก — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

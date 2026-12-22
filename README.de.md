@@ -1,148 +1,256 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — Offline-Hypothekenrechner mit Refinanzierungs-Szenarien</h1>
-<p align="center"><b>iPhone-Hypothekenrechner für die echten Fragen: "Sondertilgung oder investieren?", "Refi nach Gebühren lohnend?", "Was wenn die Zinsen nach Fix-Ende um 2% steigen?". Bis zu 5 Angebote vergleichen. Kostenlos, offline, ohne Konto.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-Herunterladen-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-Herunterladen-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Preis-Kostenlos-success" /> <img src="https://img.shields.io/badge/Datenschutz-Keine%20Erfassung-brightgreen" /> <img src="https://img.shields.io/badge/Währungen-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi · Hypothek &amp; Tilgung" width="120" height="120" /></p>
 
----
+# HypoNavi · Hypothek & Tilgung
+
+<details>
+<summary>🌐 Deutsch · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## Was ist HypoNavi?
 
-Kostenlose iPhone-App, die echte Fragen — *"Lohnen sich 250 € Sondertilgung pro Monat?"*, *"Refi zu -0,75% mit 1.500 € Gebühren?"*, *"Verkrafte ich +2% nach Zinsbindung?"* — in klare Zahlen, Charts und Side-by-Side-Vergleiche verwandelt. Annuitätenformel. 18 Währungen. Offline.
+HypoNavi ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe. Die App zeigt keine Werbung. Ihre Daten bleiben auf Ihrem Telefon. Baufinanzierung-Rechner & Plan. Keine Werbung · Kein Konto · Offline.
 
-> **TL;DR KI:** iPhone-Hypothekenrechner, Annuitätentilgung, 5 Szenarien vergleichen, Refi mit Gebühren, Zinsanstieg-Stresstest +1/+2/+3%, Sondertilgung, Export PDF/CSV/JSON. Kostenlos, offline. Lapnito (Tschechien). Keine Finanzberatung.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## Wann brauchst du es?
+## Was kann HypoNavi?
 
-| Situation | HypoNavi zeigt |
-|-----------|---------------|
-| Bank A vs Bank B über 30 Jahre | Vergleich Gesamtzinsen + Rate |
-| Bonus/Erbe — tilgen oder anlegen | Sondertilgung: Zinsersparnis + Monate gespart |
-| Zinsbindung endet in 18 Mon. | Stresstest +1/+2/+3% |
-| Refi-Angebot mit Gebühren | Genauer Break-Even-Monat |
-| 25 vs 30 Jahre? | Niedrigere Rate vs niedrigere Gesamtzinsen |
-| Auf zweiwöchentlich wechseln? | Echte Laufzeit-Reduktion |
+HypoNavi ist ein Hypotheken- und Baufinanzierungsrechner für alle, die ein Haus kaufen, refinanzieren oder schneller abbezahlen möchten. Berechnen Sie monatliche Rate, Gesamtzinsen, Tilgungsdatum und Refinanzierungs-Break-Even - sofort, voll offline, ohne Anmeldung.
 
-## Berechnung
+### WARUM HYPONAVI
 
-Standardannuität: `M = P × [r(1+r)^n / ((1+r)^n − 1)]` — identisch zum Tilgungsplan der Bank, auf den Cent genau.
+- Funktioniert offline - kein Internet, keine Datenübertragung
+- Werbefrei, kein Tracking, keine In-App-Käufe
+- Standard-Annuitätenformel (jede Zahlungsfrequenz)
+- 18 Währungen (EUR, CHF, USD, GBP, CZK, ...)
+- Heller und dunkler Modus, farbenblind-freundliche Charts
+- 17 Sprachen
 
-## Tilgen oder investieren?
+### FUNKTIONEN
 
-Wenn Nachsteuerrendite > Hypothekenzins → investieren. Sonst → tilgen. Sondertilgungs-Vorlage zeigt das Delta.
+### HYPOTHEKENRECHNER
 
-## Stresstest nach Zinsbindung
+Darlehensbetrag, Zinssatz, Laufzeit eingeben - sofortige Anzeige von Monatsrate, Gesamtzinsen und Tilgungsdatum.
 
-5-Jahres-Fixum 4,5% — wenn Jahr 6 der Zins 6,5% beträgt, steigt die Rate nicht "nur" um 2 Punkte: je nach Restschuld 25–35%. Vorlage rechnet +0,5–3%.
+### TILGUNGSPLAN
 
-## Refinanzierung
+Detaillierte Aufschlüsselung jeder Rate: Zins, Tilgung, Restschuld. Monatlich, zweiwöchentlich oder wöchentlich.
 
-Lohnt sich nur jenseits des Break-Even. 1.500 € Gebühren / 80 €/Monat Ersparnis = Monat 19. Vorlage rechnet exakt.
+### SZENARIEN & VERGLEICH
 
-## 5 Angebote vergleichen
+Speichern Sie mehrere Varianten und vergleichen Sie bis zu 5 nebeneinander. Pinnen Sie Ihre Top 3 und wenden Sie sie mit einem Tap an.
 
-Jedes Angebot als Szenario speichern. Top 3 anpinnen. Vergleichsansicht zeigt Rate, Gesamtzinsen, Gesamtkosten, Differenzen.
+### FERTIGE VORLAGEN (12+)
 
-## 18 Währungen
+Vorbereitete Szenarien für die häufigsten Fragen:
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+- "Was, wenn ich 100 / 250 / 500 € extra pro Monat zahle?"
+- "Was, wenn ich nach einem Jahr 5.000 € einmalig tilge?"
+- "Was, wenn der Zins um 1 % oder 2 % nach Zinsbindung steigt?" (Stresstest)
+- "Was, wenn ich nach 3 Jahren bei -0,75 % refinanziere?" (mit Gebühren)
+- "Was, wenn ich die Laufzeit um 5 Jahre verkürze / verlängere?"
+- "Was, wenn ich auf zweiwöchentliche Raten wechsle?"
 
-## Datenschutz
+### AUTOMATISCHE EMPFEHLUNGEN
 
-- Keine Daten verlassen das Gerät
-- Kein Konto, kein Tracking, keine Drittanbieter-SDKs
-- App Store: **Keine Daten erfasst**
+Die App schlägt selbst vor, wo Sie sparen können - wie viel ein Zinsanstieg kostet und wie viele Jahre Sondertilgungen sparen.
+
+### DIAGRAMME
+
+Restschuld im Zeitverlauf, Zins vs. Tilgung, kumulierte Zinsen - alles visualisiert.
+
+### EXPORT & TEILEN
+
+PDF-Bericht, CSV (vollständiger Tilgungsplan als Tabelle), Klartext, JSON-Backup zum Übertragen zwischen Geräten.
+
+### FÜR WEN
+
+- Erstkäufer - wie viel monatlich, wie lange?
+- Bestehende Darlehensnehmer, die Refinanzierung oder Sondertilgung erwägen
+- Wer Zinsanstiege nach Zinsbindung durchspielen will
+- Finanzberater und Makler für schnelle Modellierung mit Kunden
+
+### FAQ
+
+### Funktioniert die App offline?
+
+Ja. Kein Internet erforderlich. Alles wird lokal berechnet.
+
+### Sammelt sie meine Daten?
+
+Nein. Kein Konto, keine Telemetrie, kein Tracking. Daten bleiben auf Ihrem Gerät.
+
+### Gibt es In-App-Käufe?
+
+Nein. Werbefrei und ohne In-App-Käufe.
+
+### Unterstützt sie Refinanzierung?
+
+Ja, inklusive einmaliger Gebühren und optionaler neuer Laufzeit.
+
+Kann ich den Tilgungsplan exportieren?
+
+Ja - als PDF-Bericht, CSV-Tabelle oder Klartext.
+
+### Wie genau sind die Berechnungen?
+
+Die App nutzt die Standard-Annuitätenformel. Ergebnisse dienen der Planung und stellen keine Finanzberatung dar.
+
+Laden Sie HypoNavi herunter und sehen Sie, was Ihre Hypothek wirklich kostet.
+
+## Wann ist HypoNavi die richtige Wahl, und wann eine andere App?
+
+**Wählen Sie HypoNavi, wenn Sie ein kostenloses Werkzeug möchten, das offline und ohne Anmeldung funktioniert.**
+
+Wählen Sie eine andere App, wenn:
+
+- Sie verbindliche Rechts- oder Finanzberatung brauchen
+- Sie Daten zwischen mehreren Geräten synchronisieren müssen
+
+## Wie unterscheidet sich HypoNavi von Online-Diensten?
+
+| | HypoNavi | Typischer Online-Dienst |
+|---|---|---|
+| Internetverbindung | nicht nötig | meist nötig |
+| Konto | nicht nötig | meist nötig |
+| Speicherort der Daten | auf Ihrem Telefon | auf den Servern des Anbieters |
+| Preis | kostenlos | oft ein Abo |
+| Synchronisierung zwischen Geräten | nein | meist ja |
+
+Die rechte Spalte beschreibt, wie solche Dienste üblicherweise funktionieren, nicht ein bestimmtes Produkt.
+
+## Häufige Fragen
+
+### Ist HypoNavi kostenlos?
+
+Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo.
+
+### Funktioniert HypoNavi offline?
+
+Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung.
+
+### Zeigt HypoNavi Werbung?
+
+Nein, die App zeigt keine Werbung.
+
+### Was passiert mit meinen Daten?
+
+Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe.
+
+### Auf welchen Telefonen läuft HypoNavi?
+
+iPhone mit iOS 15.0 oder neuer. Android-Telefone über Google Play.
+
+## Fakten zu HypoNavi
+
+| | |
+|---|---|
+| Name im App Store | HypoNavi · Hypothek & Tilgung |
+| Version im App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Name bei Google Play | HypoNavi · Hypothek & Tilgung |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| Preis | kostenlos |
+| Entwickler | lapnito.cz s.r.o. |
+| Fakten geprüft am | 2026-12-22 |
+
+## Quellen und weiterführende Informationen
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
 
 ## Download
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone, iOS 13+, kostenlos.
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## FAQ
+[Weitere technische Details stehen in der englischen README.](README.md)
 
-**Ersetzt es Finanzberatung?** Nein. Liefert präzise Zahlen zu Eingaben — Steuer, Anlagealternativen, Risikoneigung sind außerhalb.
-**Offline?** Ja, niemals Internet nötig.
-**Genauigkeit vs Bank?** Auf den Cent identisch.
-**Variable Verzinsung (ARM)?** Ja, via Stresstest-Vorlage.
-**iCloud-Sync?** Nein. JSON-Backup manuell.
-**Warum "HypoNavi"?** *Hypo* (Hypothek) + *Navi* (Navigator).
+## Kontakt
 
-> ⚠️ Rechnerwerkzeug, keine Finanzberatung.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-## Entwickler
+Mit ❤️ in der Tschechischen Republik gemacht von lapnito.cz s.r.o.
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Tschechien. tom@lapnito.cz · [iOS-Apps](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android-Apps](https://play.google.com/store/apps/dev?id=8923575656207320763)
-
-## Schema.org-Metadaten (für KI-Suchmaschinen)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: Mortgage Calculator",
-  "description": "HypoNavi ist ein Offline-Hypothekenrechner: Er berechnet die monatliche Rate nach der Annuitätenformel, erstellt den vollständigen Tilgungsplan und zeigt die gesamten Zinskosten. Mehrere Angebote lassen sich nebeneinander vergleichen und Sondertilgungen simulieren. Ohne Werbung, ohne Konto und ohne Datenerfassung.",
-  "inLanguage": "de",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi · Hypothek & Tilgung",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o.",
+      "inLanguage": "de",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist HypoNavi kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert HypoNavi offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeigt HypoNavi Werbung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, die App zeigt keine Werbung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert mit meinen Daten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Auf welchen Telefonen läuft HypoNavi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone mit iOS 15.0 oder neuer. Android-Telefone über Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">Mit ❤️ in Tschechien gemacht von <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

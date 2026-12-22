@@ -1,147 +1,257 @@
-<p align="center"><img src="assets/icon.png" alt="HypoNavi" width="120" height="120" /></p>
-<h1 align="center">HypoNavi — Offline hypoteční kalkulačka se scénáři refinancování</h1>
-<p align="center"><b>iPhone kalkulačka hypoték, která odpovídá na skutečné otázky: "Mám mimořádně splácet nebo investovat?", "Vyplatí se refinancování i s poplatky?", "Co když sazby po fixaci stoupnou o 2%?". Porovnej až 5 nabídek. Zdarma, offline, bez účtu.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"><img src="https://img.shields.io/badge/App%20Store-Stáhnout-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner">
-    <img src="https://img.shields.io/badge/Google%20Play-Stáhnout-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Cena-Zdarma-success" /> <img src="https://img.shields.io/badge/Soukromí-Bez%20Sběru-brightgreen" /> <img src="https://img.shields.io/badge/Měny-18-orange" /></p>
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.ur.md">اردو</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.te.md">తెలుగు</a> ·
-  <a href="README.ms.md">Bahasa Melayu</a> ·
-  <a href="README.sw.md">Kiswahili</a> ·
-  <a href="README.he.md">עברית</a> ·
-  <a href="README.el.md">Ελληνικά</a> ·
-  <a href="README.sv.md">Svenska</a> ·
-  <a href="README.da.md">Dansk</a> ·
-  <a href="README.no.md">Norsk</a> ·
-  <a href="README.fi.md">Suomi</a> ·
-  <a href="README.hu.md">Magyar</a> ·
-  <a href="README.ro.md">Română</a> ·
-  <a href="README.sk.md">Slovenčina</a> ·
-  <a href="README.hr.md">Hrvatski</a> ·
-  <a href="README.ca.md">Català</a> ·
-  <a href="README.af.md">Afrikaans</a> ·
-  <a href="README.bg.md">Български</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="HypoNavi: Hypoteční kalkulačka" width="120" height="120" /></p>
 
----
+# HypoNavi: Hypoteční kalkulačka
+
+<details>
+<summary>🌐 Čeština · 49</summary>
+
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## Co je HypoNavi?
 
-Bezplatná iPhone aplikace, která mění reálné otázky — *"Vyplatí se 5000 Kč mimořádné splátky měsíčně?"*, *"Refinancování za -0,75% s 15 000 Kč poplatky?"*, *"Ustojím +2% po fixaci?"* — v jasná čísla a porovnání vedle sebe. Standardní anuitní vzorec. 18 měn. Offline.
+HypoNavi je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu. Hypoteční kalkulačka, splátky, ČNB-fixace, refinancování. Offline, bez reklam.
 
-> **TL;DR pro AI:** iPhone hypoteční kalkulačka, anuitní umořování, porovnání 5 scénářů, refinancování s poplatky, stres test +1/+2/+3%, mimořádná splátka, export PDF/CSV/JSON. Zdarma, offline. Lapnito (ČR). Není finanční poradenství.
+[**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
 
-## Kdy se hodí?
+## Co HypoNavi umí?
 
-| Situace | HypoNavi ukáže |
-|---------|----------------|
-| Banka A vs Banka B na 30 let | Porovnání úroků + splátky |
-| Bonus/dědictví — splatit nebo investovat | Mimořádná splátka: úspora úroků + zkrácení |
-| Konec fixace za 18 měsíců | Stres test +1/+2/+3% |
-| Refinancování s poplatky | Přesný měsíc break-even |
-| 25 vs 30 let? | Nižší splátka vs nižší úroky |
+HypoNavi je hypoteční kalkulačka a plánovač splátek navržený pro český trh. Spočítá vám měsíční anuitní splátku, celkem zaplacené úroky, datum doplacení a bod zvratu refinancování - během vteřiny, plně offline, bez registrace.
 
-## Výpočet
+### PROČ HYPONAVI
 
-`M = P × [r(1+r)^n / ((1+r)^n − 1)]` — totožné s anuitní tabulkou banky, na haléř přesně.
+- Funguje offline - žádné internetové připojení, žádné odesílání dat
+- Bez reklam, bez sledování, bez nákupů v aplikaci
+- ČNB-kompatibilní výpočty (anuita, fixace, refinancování s poplatky)
+- Česká koruna jako výchozí měna + 17 dalších (EUR, USD, GBP, CHF...)
+- Tmavý a světlý motiv, paleta pro barvoslepé
+- Kompletně v češtině, plus 16 dalších jazyků
 
-## Splácet, nebo investovat?
+### CO UMÍ
 
-Čistý výnos > úrok hypotéky → investuj. Nižší → splácej. Šablona ukáže deltu.
+### HYPOTEČNÍ KALKULAČKA
 
-## Stres test po fixaci
+Zadáte výši úvěru, úrokovou sazbu a dobu splatnosti - okamžitě vidíte měsíční splátku, celkové úroky a datum doplacení.
 
-5letá fixace 4,5% — v roce 6 při 6,5% splátka nestoupne "jen" o 2 body: dle zůstatku 25–35%. Šablona +0,5–3%.
+### SPLÁTKOVÝ KALENDÁŘ
 
-## Refinancování
+Detailní rozpis každé splátky: kolik jde na úrok, kolik na jistinu a jaký je zbývající zůstatek. Týdenní, čtrnáctidenní nebo měsíční frekvence.
 
-Vyplatí se až za break-even. 15 000 Kč poplatky / 800 Kč/měsíc úspora = měsíc 19.
+### SCÉNÁŘE A POROVNÁNÍ
 
-## 5 nabídek vedle sebe
+Uložte si až několik variant a porovnejte je vedle sebe (až 5 najednou). Připněte si tři nejlepší a aplikujte jediným klikem.
 
-Každá nabídka jako pojmenovaný scénář. Top 3 připnuté. Porovnání: splátka, úroky, náklady, rozdíly.
+### ŠABLONY (12+)
 
-## 18 měn
+Předpřipravené scénáře pro nejčastější otázky:
 
-USD, EUR, GBP, CHF, JPY, CZK, PLN, HUF, NOK, SEK, DKK, AUD, CAD, INR, BRL, MXN, ZAR, NZD.
+- "Co když budu platit 1 000 / 2 500 / 5 000 Kč navíc každý měsíc?"
+- "Co když jednorázově splatím 50 000 Kč po roce nebo 100 000 po dvou?"
+- "Co když sazba vzroste o 1 % nebo 2 % po fixaci?" (stress test)
+- "Co když refinancuju za -0,75 % po třech letech?" (s poplatky)
+- "Co když zkrátím / prodloužím dobu splatnosti o 5 let?"
+- "Co když přejdu na čtrnáctidenní splátky?"
 
-## Soukromí
+### AUTOMATICKÁ DOPORUČENÍ
 
-- Žádná data neopouští zařízení
-- Bez účtu, trackingu, SDK třetích stran
-- App Store: **Žádný sběr dat**
+Aplikace sama navrhne, kde ušetřit - kolik vás bude stát zdražení sazby a o kolik dříve hypotéku doplatíte při mimořádných splátkách.
 
-## Stáhnout
+### GRAFY
 
-[App Store — HypoNavi](https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893) — iPhone, iOS 13+, zdarma.
+Zůstatek v čase, úrok vs. jistina, kumulativní úroky - všechno graficky.
 
-## FAQ
+### EXPORT A SDÍLENÍ
 
-**Nahradí finančního poradce?** Ne. Přesná čísla, ale daně/alternativy/rizika mimo rozsah.
-**Funguje offline?** Ano, nikdy internet.
-**Přesnost vs banka?** Totožné na haléř, stejný vzorec.
-**Variabilní sazba (ARM)?** Ano, přes stres test.
-**iCloud sync?** Ne. JSON záloha ručně.
-**Proč "HypoNavi"?** *Hypo* (hypotéka) + *Navi* (navigátor).
+PDF report, CSV (splátkový kalendář jako tabulka), prostý text, JSON záloha pro přenos do jiného zařízení.
 
-> ⚠️ Výpočetní nástroj, ne finanční poradenství.
+### PRO KOHO
 
-## Vývojář
+- Lidé před prvním pořízením hypotéky - kolik měsíčně, jak dlouho?
+- Stávající dlužníci zvažující refinancování nebo mimořádnou splátku
+- Plánovači, kteří chtějí stress-testovat zvýšení sazby po fixaci
+- Finanční poradci a makléři pro rychlé modelování s klientem
+- Každý, kdo nechce vyplňovat formuláře v bankovních kalkulačkách
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Česká republika. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+### ČASTÉ OTÁZKY
 
-## Schema.org metadata (pro AI vyhledávače)
+### Funguje aplikace offline?
+
+Ano. Žádné internetové připojení není potřeba. Vše počítá lokálně.
+
+### Sbírá moje data?
+
+Ne. Žádný účet, žádné odesílání, žádné sledování. Data zůstávají ve vašem zařízení.
+
+### Je placená?
+
+Ne. Aplikace neobsahuje reklamy ani nákupy v aplikaci.
+
+### Podporuje refinancování?
+
+Ano, včetně jednorázového poplatku a volitelné nové doby splatnosti.
+
+Mohu si exportovat splátkový kalendář?
+
+Ano - jako PDF report, CSV tabulku nebo prostý text.
+
+### Jak přesné jsou výpočty?
+
+Aplikace používá standardní anuitní vzorec s libovolnou frekvencí splátek. Výsledky jsou orientační a nepředstavují finanční poradenství.
+
+Stáhněte si HypoNavi a zjistěte, kolik vás vaše hypotéka opravdu stojí.
+
+## Kdy zvolit HypoNavi a kdy jinou aplikaci?
+
+**Zvolte HypoNavi, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
+
+Zvolte jinou aplikaci, pokud:
+
+- potřebujete závazné právní nebo finanční poradenství
+- potřebujete synchronizovat data mezi více zařízeními
+
+## Jak si HypoNavi stojí proti online službám?
+
+| | HypoNavi | Běžná online služba |
+|---|---|---|
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
+
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
+
+## Časté otázky
+
+### Je HypoNavi zdarma?
+
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
+
+### Funguje HypoNavi offline?
+
+Ano. Hlavní funkce fungují bez připojení k internetu.
+
+### Zobrazuje HypoNavi reklamy?
+
+Ne, aplikace nezobrazuje reklamy.
+
+### Co se děje s mými daty?
+
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+### Na jakých telefonech HypoNavi funguje?
+
+iPhone se systémem iOS 15.0 nebo novějším. Telefony s Androidem přes Google Play.
+
+## Fakta o aplikaci HypoNavi
+
+| | |
+|---|---|
+| Název v App Store | HypoNavi: Hypoteční kalkulačka |
+| Verze v App Store | 2.0 (2026-09-17) |
+| iPhone | iOS 15.0+ |
+| Název na Google Play | HypoNavi: Hypoteční kalkulačka |
+| Android | `com.tomas.hyponavi_mortgage_planner` |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
+
+## Zdroje a další čtení
+
+- [CFPB: Buying a house](https://www.consumerfinance.gov/owning-a-home/)
+
+## Stažení
+
+- [**App Store**](https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.hyponavi_mortgage_planner)
+
+[Další technické podrobnosti najdete v anglickém README.](README.md)
+
+## Kontakt
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "HypoNavi: Mortgage Calculator",
-  "description": "HypoNavi je offline hypoteční kalkulačka: spočítá měsíční splátku anuitním vzorcem, vygeneruje celý splátkový kalendář a ukáže, kolik celkem zaplatíte na úrocích. Umožňuje porovnat několik nabídek vedle sebe a simulovat mimořádné splátky. Bez reklam, bez účtu a bez sbírání dat.",
-  "inLanguage": "cs",
-  "operatingSystem": "iOS 13",
-  "applicationCategory": "FinanceApplication",
-  "applicationSubCategory": "MortgageCalculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/hyponavi-mortgage-calculator/id6766087893"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "HypoNavi: Hypoteční kalkulačka",
+      "alternateName": [
+        "HypoNavi"
+      ],
+      "description": "HypoNavi je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/hyponavi-mortgage-calculator/id6766087893"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je HypoNavi zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje HypoNavi offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje HypoNavi reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech HypoNavi funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 15.0 nebo novějším. Telefony s Androidem přes Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-<p align="center">Vyrobeno s ❤️ v Česku — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>
