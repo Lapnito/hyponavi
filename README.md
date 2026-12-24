@@ -193,7 +193,7 @@ Over 25–30 years, even a "low" rate accumulates. A $300,000 / 30-year / 5% mor
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/hyponavi-mortgage-calculator-loan-comparison) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
 ## Sources and further reading
 
